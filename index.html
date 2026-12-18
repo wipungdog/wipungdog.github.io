@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>위풍댕댕하개 — 반려견 사료 · 간식 · 용품</title>
+<meta name="description" content="세 아이들과 같이 즐기는 반려견 사료·간식·용품 브랜드, 위풍댕댕하개.">
+<style>
+  :root{
+    --butter:#F7E396;
+    --butter-soft:#FBF1C7;
+    --butter-deep:#EFD063;
+    --cream:#FFFDF7;
+    --cream-2:#FFF9E8;
+    --brown:#3A2E25;
+    --brown-2:#5E4F42;
+    --brown-3:#8A7767;
+    --caramel:#E0A23C;
+    --caramel-deep:#C48526;
+    --sage:#DCE8CB;
+    --peach:#F9DDBF;
+    --line:rgba(58,46,37,.10);
+    --line-strong:rgba(58,46,37,.16);
+    --shadow-sm:0 6px 18px rgba(58,46,37,.06);
+    --shadow-md:0 18px 40px rgba(58,46,37,.10);
+    --radius:28px;
+    --max:1180px;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--brown);
+    font-family:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Pretendard",sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  figure{margin:0}
+  .wrap{width:min(100% - 48px, var(--max));margin-inline:auto}
+  .keep{word-break:keep-all}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,253,247,.88);
+    backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+    min-height:76px;padding-block:10px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+  .brand-logo{
+    width:46px;height:46px;border-radius:50%;object-fit:cover;
+    border:2px solid var(--butter);background:var(--butter-soft);
+    box-shadow:0 4px 12px rgba(58,46,37,.08);
+  }
+  .brand-name{font-weight:800;font-size:19px;letter-spacing:-.03em;white-space:nowrap}
+  .nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .nav a{
+    display:inline-flex;align-items:center;
+    padding:10px 14px;border-radius:999px;
+    font-size:15px;font-weight:600;color:var(--brown-2);
+    transition:background .18s ease,color .18s ease;
+    white-space:nowrap;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--butter-soft);color:var(--brown);outline:none}
+  .nav a.nav-cta{
+    background:var(--brown);color:var(--cream);padding:10px 18px;margin-left:6px;
+    box-shadow:0 6px 16px rgba(58,46,37,.18);
+  }
+  .nav a.nav-cta:hover,.nav a.nav-cta:focus-visible{background:#2b221b;color:var(--cream)}
+
+  /* ---------- shared ---------- */
+  .section{padding:96px 0}
+  .section-head{max-width:640px;margin-bottom:44px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--caramel-deep);margin-bottom:16px;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--caramel)}
+  .section-title{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.25;letter-spacing:-.035em}
+  .section-lead{margin-top:16px;color:var(--brown-2);font-size:17px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    height:52px;padding:0 24px;border-radius:999px;
+    font-size:15px;font-weight:700;letter-spacing:-.01em;
+    border:1.5px solid transparent;cursor:pointer;
+    transition:transform .16s ease, box-shadow .16s ease, background .16s ease;
+    white-space:nowrap;
+  }
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+  .btn-primary{background:var(--brown);color:var(--cream);box-shadow:0 10px 24px rgba(58,46,37,.2)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(58,46,37,.24)}
+  .btn-yellow{background:var(--butter);color:var(--brown);box-shadow:0 8px 20px rgba(224,162,60,.22)}
+  .btn-yellow:hover{background:var(--butter-deep);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--brown)}
+  .btn-ghost:hover{background:var(--butter-soft)}
+  .btn.is-pending{
+    background:var(--cream-2);color:var(--brown-3);border-color:var(--line);
+    cursor:default;box-shadow:none;
+  }
+  .tag{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.4;
+  }
+  .tag-live{background:#E4F1D6;color:#3F6B22}
+  .tag-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#5E9B34}
+  .tag-soon{background:rgba(58,46,37,.07);color:var(--brown-3)}
+  .tag-sample{background:var(--butter);color:var(--brown)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:72px 0 84px;background:var(--cream)}
+  .hero::before,.hero::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(70px);z-index:0;pointer-events:none;
+  }
+  .hero::before{width:520px;height:520px;background:rgba(247,227,150,.55);top:-220px;right:-120px}
+  .hero::after{width:360px;height:360px;background:rgba(249,221,191,.5);bottom:-200px;left:-120px}
+  .hero-grid{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;
+  }
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--butter-soft);border:1px solid rgba(224,162,60,.25);
+    color:var(--brown);font-size:13px;font-weight:700;
+    padding:8px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--caramel)}
+  .hero h1{
+    font-size:clamp(38px,5.2vw,62px);
+    font-weight:900;line-height:1.16;letter-spacing:-.045em;
+    word-break:keep-all;
+  }
+  .hero h1 .hl{
+    position:relative;display:inline-block;z-index:0;white-space:nowrap;
+  }
+  .hero h1 .hl::after{
+    content:"";position:absolute;left:-.06em;right:-.06em;bottom:.06em;height:.38em;
+    background:var(--butter);border-radius:6px;z-index:-1;
+  }
+  .hero-lead{margin-top:22px;max-width:510px;color:var(--brown-2);font-size:17.5px;line-height:1.75}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-note{margin-top:18px;font-size:13.5px;color:var(--brown-3)}
+  .hero-visual{position:relative}
+  .hero-frame{
+    border-radius:32px;overflow:hidden;background:var(--butter);
+    box-shadow:var(--shadow-md);
+    border:6px solid #fff;
+    transform:rotate(.6deg);
+  }
+  .hero-frame img{width:100%;height:auto;aspect-ratio:1692/929;object-fit:cover}
+  .hero-chip{
+    position:absolute;left:-18px;bottom:28px;
+    display:flex;align-items:center;gap:10px;
+    background:var(--cream);border:1px solid var(--line);
+    border-radius:18px;padding:10px 16px 10px 10px;
+    box-shadow:var(--shadow-md);
+  }
+  .hero-chip img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+  .hero-chip strong{display:block;font-size:13.5px;font-weight:800;line-height:1.35}
+  .hero-chip span{display:block;font-size:12px;color:var(--brown-3);line-height:1.35}
+
+  .trust-strip{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;
+    margin-top:56px;position:relative;z-index:1;
+  }
+  .trust-item{
+    display:flex;align-items:center;gap:14px;
+    background:var(--cream);border:1px solid var(--line);
+    border-radius:20px;padding:18px 20px;box-shadow:var(--shadow-sm);
+  }
+  .trust-icon{
+    flex:0 0 auto;width:42px;height:42px;border-radius:14px;
+    display:grid;place-items:center;background:var(--butter-soft);color:var(--caramel-deep);
+  }
+  .trust-icon svg{width:22px;height:22px}
+  .trust-item strong{display:block;font-size:15px;font-weight:800;line-height:1.4}
+  .trust-item span{display:block;font-size:13px;color:var(--brown-3);line-height:1.45}
+
+  /* ---------- story ---------- */
+  .story{background:var(--cream-2)}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .story-photo{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow-md);background:var(--butter-soft);
+  }
+  .story-photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+  .story-photo figcaption{
+    position:absolute;left:16px;right:16px;bottom:16px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    background:rgba(255,253,247,.92);backdrop-filter:blur(6px);
+    border-radius:16px;padding:12px 16px;
+    font-size:13px;font-weight:700;color:var(--brown);
+  }
+  .story-photo figcaption span{font-weight:500;color:var(--brown-3);font-size:12.5px}
+  .story-copy p+p{margin-top:16px}
+  .story-copy .body{color:var(--brown-2);font-size:16.5px}
+  .values{display:grid;gap:12px;margin-top:28px}
+  .value{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:16px 18px;
+  }
+  .value-num{
+    flex:0 0 auto;width:30px;height:30px;border-radius:50%;
+    display:grid;place-items:center;
+    background:var(--butter);color:var(--brown);font-size:13px;font-weight:800;
+  }
+  .value strong{display:block;font-size:15px;font-weight:800;line-height:1.45}
+  .value p{font-size:13.5px;color:var(--brown-3);line-height:1.55;margin-top:2px}
+
+  .village{
+    margin-top:64px;
+    display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;
+    background:var(--brown);color:var(--cream);
+    border-radius:32px;padding:48px 52px;position:relative;overflow:hidden;
+  }
+  .village::after{
+    content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+    background:rgba(247,227,150,.14);right:-120px;top:-140px;pointer-events:none;
+  }
+  .village .eyebrow{color:var(--butter)}
+  .village .eyebrow::before{background:var(--butter)}
+  .village h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;line-height:1.3;letter-spacing:-.03em;word-break:keep-all}
+  .village p{margin-top:14px;color:rgba(255,253,247,.8);font-size:15.5px;line-height:1.75}
+  .village .fine{margin-top:16px;font-size:12.5px;color:rgba(255,253,247,.55)}
+  .village-flow{position:relative;z-index:1;display:grid;gap:10px}
+  .flow-card{
+    display:flex;align-items:center;gap:14px;
+    background:rgba(255,253,247,.08);border:1px solid rgba(255,253,247,.14);
+    border-radius:18px;padding:14px 18px;
+  }
+  .flow-icon{
+    width:42px;height:42px;border-radius:14px;display:grid;place-items:center;flex:0 0 auto;
+    background:var(--butter);color:var(--brown);
+  }
+  .flow-icon svg{width:22px;height:22px}
+  .flow-icon.muted{background:rgba(255,253,247,.14);color:var(--butter)}
+  .flow-card strong{display:block;font-size:14.5px;font-weight:800;line-height:1.4}
+  .flow-card span{display:block;font-size:12.5px;color:rgba(255,253,247,.65);line-height:1.45}
+  .flow-arrow{display:grid;place-items:center;color:var(--butter);font-size:18px;font-weight:800;line-height:1}
+  .village-actions{margin-top:22px;position:relative;z-index:1}
+  .btn.btn-village-pending{
+    background:rgba(255,253,247,.10);color:rgba(255,253,247,.82);
+    border-color:rgba(255,253,247,.22);cursor:default;box-shadow:none;
+    height:auto;min-height:52px;padding-block:10px;
+    flex-wrap:wrap;white-space:normal;text-align:center;
+  }
+  .btn.btn-village-pending .tag-soon{background:rgba(247,227,150,.18);color:var(--butter)}
+
+  /* ---------- products ---------- */
+  .products{background:var(--cream)}
+  .sample-note{
+    display:flex;align-items:flex-start;gap:10px;
+    background:var(--butter-soft);border:1px solid rgba(224,162,60,.28);
+    border-radius:16px;padding:14px 18px;margin-bottom:28px;
+    font-size:13.5px;color:var(--brown-2);line-height:1.6;
+  }
+  .sample-note svg{width:18px;height:18px;flex:0 0 auto;margin-top:1px;color:var(--caramel-deep)}
+  .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .product-card{
+    display:flex;flex-direction:column;
+    background:var(--cream);border:1px solid var(--line);border-radius:24px;
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+  .product-art{position:relative;aspect-ratio:4/3;display:grid;place-items:center;padding:14px}
+  .product-art svg{width:100%;height:100%;max-width:220px}
+  .product-art .tag-sample{position:absolute;left:14px;top:14px}
+  .art-butter{background:linear-gradient(145deg,#FDF5D4,#F7E396)}
+  .art-peach{background:linear-gradient(145deg,#FEF0E1,#F9DDBF)}
+  .art-sage{background:linear-gradient(145deg,#F1F6E6,#DCE8CB)}
+  .art-cream{background:linear-gradient(145deg,#FFFDF7,#FBF1C7)}
+  .product-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .product-cat{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--caramel-deep)}
+  .product-name{font-size:17px;font-weight:800;line-height:1.4;letter-spacing:-.02em}
+  .product-desc{font-size:13.5px;color:var(--brown-3);line-height:1.6}
+  .product-price{
+    margin-top:auto;padding-top:14px;border-top:1px dashed var(--line-strong);
+    display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;
+  }
+  .product-price strong{font-size:14px;font-weight:800}
+  .product-price span{font-size:12px;color:var(--brown-3)}
+
+  .store-links{
+    margin-top:36px;background:var(--cream-2);border:1px solid var(--line);
+    border-radius:24px;padding:26px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  }
+  .store-links-copy strong{display:block;font-size:17px;font-weight:800;letter-spacing:-.02em}
+  .store-links-copy span{display:block;font-size:13.5px;color:var(--brown-3);margin-top:2px}
+  .store-btns{display:flex;gap:10px;flex-wrap:wrap}
+  .store-btn{cursor:default}
+  .store-btn .store-mark,.footer-inquiry .store-mark{
+    width:22px;height:22px;border-radius:7px;display:grid;place-items:center;
+    font-size:11px;font-weight:900;line-height:1;flex:0 0 auto;
+  }
+  .mark-naver{background:#03C75A;color:#fff}
+  .mark-kakao{background:#FEE500;color:#3A1D1D}
+  .mark-coupang{background:#E5252A;color:#fff}
+
+  /* ---------- channels ---------- */
+  .channels{background:var(--cream-2)}
+  .channel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .channel-card{
+    display:flex;flex-direction:column;gap:14px;
+    background:var(--cream);border:1px solid var(--line);border-radius:24px;
+    padding:22px;box-shadow:var(--shadow-sm);
+  }
+  .channel-card.is-live{border-color:rgba(224,162,60,.5);box-shadow:0 14px 32px rgba(224,162,60,.16)}
+  .channel-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .channel-icon{
+    width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex:0 0 auto;
+  }
+  .channel-icon svg{width:24px;height:24px}
+  .ci-youtube{background:#FFE0DE;color:#E5252A}
+  .ci-naver{background:#DCF5E5;color:#03A94C}
+  .ci-kakao{background:#FEE500;color:#3A1D1D}
+  .ci-coupang{background:#FCE0E0;color:#E5252A}
+  .ci-instagram{background:#FBE7DC;color:#C13584}
+  .ci-threads{background:#E8E2D9;color:#3A2E25}
+  .ci-tiktok{background:#E9E4DC;color:#241E19}
+  .ci-blog{background:#FBF1C7;color:#C48526}
+  .channel-name{font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+  .channel-handle{font-size:13px;color:var(--brown-3);line-height:1.5}
+  .channel-card .btn{width:100%;height:44px;font-size:14px;margin-top:auto}
+  .channel-more{
+    margin-top:22px;text-align:center;font-size:13.5px;color:var(--brown-3);
+  }
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--brown);color:rgba(255,253,247,.86);padding:64px 0 36px}
+  .footer-top{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,253,247,.12)}
+  .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .footer-brand img{width:46px;height:46px;border-radius:50%;border:2px solid var(--butter)}
+  .footer-brand strong{font-size:19px;font-weight:800;color:var(--cream);letter-spacing:-.03em}
+  .footer-tagline{font-size:15px;line-height:1.75;color:rgba(255,253,247,.72);max-width:440px}
+  .footer-info{font-size:13.5px;line-height:1.9;color:rgba(255,253,247,.62)}
+  .footer-info strong{display:block;color:var(--cream);font-size:13.5px;font-weight:800;margin-bottom:6px}
+  .footer-info .pending{
+    display:inline-block;padding:1px 8px;border-radius:6px;
+    background:rgba(247,227,150,.16);color:var(--butter);font-size:12px;font-weight:700;margin-left:4px;
+  }
+  .footer-contact{margin-top:18px}
+  .btn.footer-inquiry{
+    height:auto;min-height:46px;padding:10px 18px;
+    background:rgba(247,227,150,.14);border-color:rgba(247,227,150,.36);
+    color:var(--butter);font-size:13.5px;cursor:default;box-shadow:none;
+    flex-wrap:wrap;white-space:normal;text-align:left;
+  }
+  .btn.footer-inquiry .tag-soon{background:rgba(255,253,247,.14);color:rgba(255,253,247,.72)}
+  .footer-contact-note{margin-top:8px;font-size:12px;color:rgba(255,253,247,.45);line-height:1.5}
+  .footer-bottom{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    padding-top:28px;font-size:12.5px;color:rgba(255,253,247,.5);
+  }
+  .footer-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+  .footer-links a{color:rgba(255,253,247,.72);border-bottom:1px dashed rgba(255,253,247,.28);padding-bottom:1px}
+  .footer-links a:hover{color:var(--butter)}
+  .footer-note{width:100%;font-size:12px;color:rgba(255,253,247,.4);margin-top:6px}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1040px){
+    .product-grid{grid-template-columns:repeat(2,1fr)}
+    .channel-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{gap:36px}
+  }
+  @media (max-width:860px){
+    .section{padding:72px 0}
+    .hero{padding:48px 0 64px}
+    .hero-grid,.story-grid,.village{grid-template-columns:1fr}
+    .hero-frame{transform:none;border-radius:26px}
+    .hero-chip{left:12px;bottom:12px}
+    .story-grid{gap:32px}
+    .village{padding:34px 26px;gap:26px}
+    .footer-top{grid-template-columns:1fr;gap:28px}
+  }
+  @media (max-width:720px){
+    .wrap{width:min(100% - 32px, var(--max))}
+    .header-inner{flex-wrap:wrap;gap:8px 12px;min-height:0;padding:10px 0 8px}
+    .brand-logo{width:40px;height:40px}
+    .brand-name{font-size:17px}
+    .nav{width:100%;justify-content:flex-start;flex-wrap:nowrap;gap:2px;margin-left:-8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+    .nav::-webkit-scrollbar{display:none}
+    .nav a{padding:8px 8px;font-size:13px;flex:0 0 auto}
+    .nav a.nav-cta{margin-left:0;padding:8px 12px;font-size:13px}
+    .trust-strip{grid-template-columns:1fr;margin-top:36px}
+    .hero-lead{font-size:16px}
+    .hero-actions .btn{flex:1 1 auto}
+  }
+  @media (max-width:560px){
+    .section{padding:60px 0}
+    .product-grid,.channel-grid{grid-template-columns:1fr}
+    .product-art{aspect-ratio:16/9}
+    .product-art svg{max-width:170px}
+    .store-links{padding:22px 20px}
+    .store-btns{width:100%}
+    .store-btns .btn{flex:1 1 100%}
+    .hero-chip{position:static;margin-top:12px;display:inline-flex}
+    .hero-visual{display:flex;flex-direction:column;align-items:flex-start}
+    .story-photo figcaption{position:static;border-radius:0;background:var(--cream-2);backdrop-filter:none;padding:14px 18px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="위풍댕댕하개 홈으로">
+      <img class="brand-logo" src="assets/wipung_profile.png" alt="위풍댕댕하개 프로필 로고">
+      <span class="brand-name">위풍댕댕하개</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#story">브랜드 스토리</a>
+      <a href="#products">베스트 상품</a>
+      <a href="#channels">채널 허브</a>
+      <a href="#products" class="nav-cta">스토어 바로가기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge"><span class="dot"></span>반려견 사료 · 간식 · 용품 전문</span>
+          <h1>우리 아이의 하루를,<br>더 <span class="hl">위풍댕댕하개</span>.</h1>
+          <p class="hero-lead keep">세 아이들과 함께 시작한 「위풍댕댕하개」입니다. 아이가 좋아하고 보호자도 편하게 쓰는 것들을 하나씩 모았습니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">스토어 바로가기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="#E5252A" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+              유튜브 @wipung_dog
+            </a>
+          </div>
+          <p class="hero-note">스토어 입점 준비 중 · 유튜브 채널은 지금 만나볼 수 있어요.</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/wipung_banner.png" alt="위풍댕댕하개 버터 옐로우 배너 — 우리 집 세 아이들">
+          </div>
+          <div class="hero-chip">
+            <img src="assets/wipung_profile.png" alt="">
+            <div>
+              <strong>세 아이들이 먼저 씁니다</strong>
+              <span>우리 집 세 아이들</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.5-2.6 7.5-6 7.5-10.2A5.3 5.3 0 0 0 12 7.6a5.3 5.3 0 0 0-7.5 3.2C4.5 15 7.5 18.4 12 21z"/><path d="M12 7.6V3.5M9 5l3-1.5L15 5"/></svg>
+          </span>
+          <div>
+            <strong>매일의 즐거움</strong>
+            <span>아이들이 먼저 좋아하는 맛</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c4.8 3.2 7.6 8.4 8 15.3M18.4 18.4c-4.8-3.2-7.6-8.4-8-15.3"/></svg>
+          </span>
+          <div>
+            <strong>실용적인 용품</strong>
+            <span>산책과 놀이에 꼭 필요한 것만</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="17.5" cy="6.5" r="2.5"/><path d="M8.5 15.5c1.2-.7 2.2-1.7 2.8-2.9M13.5 10.4c.7-1.2 1.7-2.2 2.9-2.8"/></svg>
+          </span>
+          <div>
+            <strong>같이 즐기는 일상</strong>
+            <span>보호자와 아이가 함께 웃는 하루</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BRAND STORY ================= -->
+  <section class="section story" id="story">
+    <div class="wrap">
+      <div class="story-grid">
+        <figure class="story-photo">
+          <img src="assets/wipung_kids.jpg" alt="꽃밭에서 나란히 앉아 있는 우리 집 세 아이들">
+          <figcaption>
+            우리 집 세 아이들
+          </figcaption>
+        </figure>
+
+        <div class="story-copy">
+          <span class="eyebrow">BRAND STORY</span>
+          <h2 class="section-title keep">세 아이들과 함께,<br>매일 기분 좋게.</h2>
+          <p class="body keep" style="margin-top:18px">위풍댕댕하개는 우리 집 세 아이들과 함께 지내며 시작했습니다. 아이들이 꼬리 흔들며 좋아하는 간식, 매일 산책하고 놀 때 손이 자주 가는 용품 — 보호자도 편하게 쓸 수 있는 것들을 하나씩 모았습니다.</p>
+          <p class="body keep" style="margin-top:14px">아이들이 좋아하는 순간, 보호자가 함께 웃는 순간이 더 많아지면 좋겠습니다. 오늘도 우리 집 세 아이들과 같이 즐기는 마음으로 하나씩 챙깁니다.</p>
+
+          <div class="values">
+            <div class="value">
+              <span class="value-num">1</span>
+              <div>
+                <strong>잘 먹는 즐거움</strong>
+                <p class="keep">아이들이 기다리는 간식과 한 끼. 냠냠 잘 먹는 모습이 제일 좋아요.</p>
+              </div>
+            </div>
+            <div class="value">
+              <span class="value-num">2</span>
+              <div>
+                <strong>손이 자주 가는 용품</strong>
+                <p class="keep">산책과 놀이가 편해지는 데일리 아이템. 매일 손이 자주 가는 것만 담았어요.</p>
+              </div>
+            </div>
+            <div class="value">
+              <span class="value-num">3</span>
+              <div>
+                <strong>같이 즐기는 시간</strong>
+                <p class="keep">하루의 작은 순간까지 함께 즐겁도록. 우리 집 세 아이들과 같이 웃어요.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 강아지 빌리지 포인트 연계 -->
+      <div class="village">
+        <div>
+          <span class="eyebrow">COMING SOON · 강아지 빌리지 연계</span>
+          <h3>게임 속 포인트가,<br>우리 아이 간식으로 이어집니다.</h3>
+          <p class="keep">안드로이드 다마고치 게임 「강아지 빌리지」에서 모은 포인트를 위풍댕댕하개 사료·용품 혜택으로 바꿀 수 있도록 준비하고 있습니다. 게임을 키우는 즐거움이 우리 아이의 하루까지 이어지도록 만듭니다.</p>
+          <p class="fine">연계 방식과 제공 혜택은 준비가 완료되는 대로 공지합니다.</p>
+          <div class="village-actions">
+            <span class="btn btn-village-pending" aria-disabled="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>
+              강아지 빌리지 앱 다운로드
+              <span class="tag tag-soon">준비 중</span>
+            </span>
+          </div>
+        </div>
+        <div class="village-flow" aria-label="강아지 빌리지 포인트 연계 흐름">
+          <div class="flow-card">
+            <span class="flow-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/><circle cx="9.5" cy="9" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="9" r="1" fill="currentColor" stroke="none"/><path d="M9.5 13c.8.8 1.7 1.2 2.5 1.2s1.7-.4 2.5-1.2"/></svg>
+            </span>
+            <div>
+              <strong>강아지 빌리지 플레이</strong>
+              <span>다마고치처럼 키우는 강아지와 포인트 모으기</span>
+            </div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-card">
+            <span class="flow-icon muted" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>
+            </span>
+            <div>
+              <strong>위풍댕댕하개 포인트 전환</strong>
+              <span>게임 포인트를 브랜드 혜택으로 연결 (준비 중)</span>
+            </div>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">↓</div>
+          <div class="flow-card">
+            <span class="flow-icon muted" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-1.6 8.2a2 2 0 0 1-2 1.6H7.6a2 2 0 0 1-2-1.6L4 10z"/><path d="M8.5 10c0-2.5 1.5-4.5 3.5-4.5s3.5 2 3.5 4.5"/></svg>
+            </span>
+            <div>
+              <strong>사료 · 간식 · 용품 혜택</strong>
+              <span>모은 포인트로 우리 아이 선물하기</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="section products" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BEST PRODUCTS</span>
+        <h2 class="section-title keep">위풍댕댕하개 인기 상품</h2>
+        <p class="section-lead keep">매일 쓰는 것일수록, 같이 즐겁게. 세 아이들이 좋아하는 대표 상품을 소개합니다.</p>
+      </div>
+
+      <div class="sample-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>
+        <span class="keep">아래 상품명·구성·가격은 홈페이지 시안용 <strong>예시</strong>이며, 실제 출시 상품과 가격·상세는 추후 확정됩니다.</span>
+      </div>
+
+      <div class="product-grid">
+        <!-- 1. 사료 -->
+        <article class="product-card">
+          <div class="product-art art-butter">
+            <span class="tag tag-sample">예시</span>
+            <svg viewBox="0 0 240 180" role="img" aria-label="사료그릇 일러스트">
+              <ellipse cx="120" cy="152" rx="80" ry="11" fill="#3A2E25" opacity=".10"/>
+              <circle cx="84" cy="70" r="12" fill="#9A6231"/><circle cx="104" cy="62" r="11" fill="#B0763E"/>
+              <circle cx="124" cy="68" r="12" fill="#8C5629"/><circle cx="145" cy="62" r="11" fill="#B0763E"/>
+              <circle cx="160" cy="72" r="10" fill="#9A6231"/><circle cx="114" cy="76" r="10" fill="#A66B36"/>
+              <path d="M38 86h164a9 9 0 0 1 8.9 10.3l-6.6 40a24 24 0 0 1-23.6 20.2H59.3a24 24 0 0 1-23.6-20.2l-6.6-40A9 9 0 0 1 38 86z" fill="#F0B43C"/>
+              <rect x="30" y="76" width="180" height="22" rx="11" fill="#FFD36B"/>
+              <rect x="38" y="111" width="164" height="8" rx="4" fill="#E0A23C" opacity=".55"/>
+              <g fill="#FFFDF7">
+                <ellipse cx="120" cy="128" rx="13" ry="10"/>
+                <circle cx="102" cy="118" r="6"/><circle cx="114" cy="113" r="6.5"/>
+                <circle cx="127" cy="113" r="6.5"/><circle cx="139" cy="118" r="6"/>
+              </g>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">사료</span>
+            <h3 class="product-name">위풍댕댕 오리지널 사료</h3>
+            <p class="product-desc keep">세 아이가 매일 기다리는 맛있는 한 끼. 아이들이 좋아하는 맛을 가득 담았습니다.</p>
+            <div class="product-price"><strong>가격 추후 확정</strong><span>3kg 예시</span></div>
+          </div>
+        </article>
+
+        <!-- 2. 간식 -->
+        <article class="product-card">
+          <div class="product-art art-peach">
+            <span class="tag tag-sample">예시</span>
+            <svg viewBox="0 0 240 180" role="img" aria-label="뼈다귀 간식 일러스트">
+              <ellipse cx="120" cy="150" rx="76" ry="11" fill="#3A2E25" opacity=".10"/>
+              <g transform="rotate(-10 120 92)">
+                <rect x="78" y="78" width="84" height="28" rx="14" fill="#F3CC8E"/>
+                <circle cx="74" cy="72" r="16" fill="#F3CC8E"/><circle cx="74" cy="112" r="16" fill="#F3CC8E"/>
+                <circle cx="166" cy="72" r="16" fill="#F3CC8E"/><circle cx="166" cy="112" r="16" fill="#F3CC8E"/>
+                <circle cx="70" cy="68" r="6" fill="#FFF3DA" opacity=".85"/>
+                <circle cx="162" cy="68" r="6" fill="#FFF3DA" opacity=".85"/>
+                <rect x="86" y="83" width="58" height="6" rx="3" fill="#FFF3DA" opacity=".8"/>
+              </g>
+              <circle cx="58" cy="132" r="9" fill="#E9B35A"/><circle cx="190" cy="56" r="7" fill="#E9B35A"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">간식</span>
+            <h3 class="product-name">한입 촉촉 닭가슴살 트릿</h3>
+            <p class="product-desc keep">한입 크기로 간편하게 주는 닭가슴살 트릿. 훈련과 산책에도 좋아요.</p>
+            <div class="product-price"><strong>가격 추후 확정</strong><span>100g 예시</span></div>
+          </div>
+        </article>
+
+        <!-- 3. 산책용품 - 하네스 -->
+        <article class="product-card">
+          <div class="product-art art-sage">
+            <span class="tag tag-sample">예시</span>
+            <svg viewBox="0 0 240 180" role="img" aria-label="산책 하네스 일러스트">
+              <ellipse cx="120" cy="154" rx="66" ry="10" fill="#3A2E25" opacity=".10"/>
+              <path d="M80 46 Q120 30 160 46 L170 116 Q120 140 70 116 Z" fill="#EDB24E"/>
+              <ellipse cx="120" cy="46" rx="27" ry="12" fill="#F1F6E6"/>
+              <path d="M80 46 Q120 66 160 46" fill="none" stroke="#D99A2B" stroke-width="6" stroke-linecap="round"/>
+              <rect x="64" y="88" width="112" height="18" rx="9" fill="#3A2E25"/>
+              <rect x="106" y="83" width="28" height="28" rx="7" fill="#FFFDF7" stroke="#3A2E25" stroke-width="4"/>
+              <rect x="116" y="91" width="8" height="12" rx="3" fill="#3A2E25"/>
+              <circle cx="120" cy="74" r="9" fill="none" stroke="#C48526" stroke-width="5"/>
+              <path d="M96 122 Q120 132 144 122" fill="none" stroke="#FFF3DA" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">산책용품</span>
+            <h3 class="product-name">위풍 클레이 하네스</h3>
+            <p class="product-desc keep">가볍고 부드러운 착용감의 산책 하네스. 세 아이 모두 편하게.</p>
+            <div class="product-price"><strong>가격 추후 확정</strong><span>S~XL 예시</span></div>
+          </div>
+        </article>
+
+        <!-- 4. 산책용품 - 리드줄 -->
+        <article class="product-card">
+          <div class="product-art art-cream">
+            <span class="tag tag-sample">예시</span>
+            <svg viewBox="0 0 240 180" role="img" aria-label="산책 리드줄 일러스트">
+              <ellipse cx="120" cy="154" rx="72" ry="10" fill="#3A2E25" opacity=".10"/>
+              <path d="M66 58 C 104 36, 132 92, 106 112 S 152 148, 188 92" fill="none" stroke="#DB9C36" stroke-width="13" stroke-linecap="round"/>
+              <circle cx="54" cy="62" r="21" fill="none" stroke="#DB9C36" stroke-width="13"/>
+              <rect x="176" y="78" width="30" height="22" rx="9" transform="rotate(38 191 89)" fill="#3A2E25"/>
+              <circle cx="196" cy="100" r="9" fill="none" stroke="#C48526" stroke-width="5"/>
+              <rect x="146" y="120" width="34" height="16" rx="8" transform="rotate(20 163 128)" fill="#F7E396" stroke="#D99A2B" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="product-body">
+            <span class="product-cat">산책용품</span>
+            <h3 class="product-name">위풍 산책 리드줄</h3>
+            <p class="product-desc keep">손에 부드럽게 감기는 데일리 리드줄. 하네스와 함께 맞춰 쓰기 좋아요.</p>
+            <div class="product-price"><strong>가격 추후 확정</strong><span>1.5m 예시</span></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- 스토어 바로가기 -->
+      <div class="store-links">
+        <div class="store-links-copy">
+          <strong>어디서 구매하시나요?</strong>
+          <span class="keep">스토어 입점이 완료되면 아래 버튼이 바로 연결됩니다. (현재 준비 중)</span>
+        </div>
+        <div class="store-btns">
+          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
+            <span class="store-mark mark-naver" aria-hidden="true">N</span>스마트스토어 <span class="tag tag-soon">준비 중</span>
+          </span>
+          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
+            <span class="store-mark mark-kakao" aria-hidden="true">T</span>톡스토어 <span class="tag tag-soon">준비 중</span>
+          </span>
+          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
+            <span class="store-mark mark-coupang" aria-hidden="true">C</span>쿠팡 <span class="tag tag-soon">준비 중</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CHANNEL HUB ================= -->
+  <section class="section channels" id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CHANNEL HUB</span>
+        <h2 class="section-title keep">어디서 만나도, 위풍댕댕하개</h2>
+        <p class="section-lead keep">유튜브부터 스토어·SNS까지, 채널마다 같은 마음으로 세 아이들의 이야기와 우리 아이의 하루를 전합니다.</p>
+      </div>
+
+      <div class="channel-grid">
+        <!-- YouTube -->
+        <article class="channel-card is-live">
+          <div class="channel-top">
+            <span class="channel-icon ci-youtube" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            </span>
+            <span class="tag tag-live">연결됨</span>
+          </div>
+          <div>
+            <h3 class="channel-name">유튜브</h3>
+            <p class="channel-handle">@wipung_dog</p>
+          </div>
+          <a class="btn btn-primary" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener">채널 보기</a>
+        </article>
+
+        <!-- 스마트스토어 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-naver" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h5.2l3.8 6.1V4H19v16h-5.2L10 13.9V20H5z"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">스마트스토어</h3>
+            <p class="channel-handle">네이버 공식 판매처</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 톡스토어 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-kakao" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.8 3 2.5 6.4 2.5 10.6c0 2.6 1.7 4.9 4.3 6.3l-1 3.7c-.1.4.3.7.7.5l4.2-2.7c.4.1.9.1 1.3.1 5.2 0 9.5-3.4 9.5-7.6S17.2 3 12 3z"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">카카오톡 쇼핑하기</h3>
+            <p class="channel-handle">톡스토어 · 카카오톡 안에서 간편하게</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 쿠팡 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-coupang" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v3.2H4zM4 10.4h16V19H4z" opacity=".18"/><path d="M8.2 8.3v7.2c0 .9.7 1.6 1.6 1.6h4.4v-2.1h-3.7c-.3 0-.5-.2-.5-.5V8.3z"/><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">쿠팡</h3>
+            <p class="channel-handle">쿠팡 공식 판매처</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 인스타그램 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-instagram" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">인스타그램</h3>
+            <p class="channel-handle">세 아이들의 일상을 사진으로</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 스레드 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-threads" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 24h-.01c-3.58-.02-6.33-1.2-8.18-3.5C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.02.88 6.73 2.56 1.4 1.38 2.43 3.3 3.02 5.66a.75.75 0 0 1-1.45.36c-.5-2.01-1.35-3.6-2.47-4.7-1.35-1.33-3.24-2.03-5.55-2.04-3.07.02-5.42 1-6.98 2.93C3.93 6.44 3.2 8.89 3.18 12c.02 3.11.75 5.56 2.16 7.24 1.56 1.92 3.9 2.9 6.98 2.93 2.2-.02 3.79-.57 5.11-1.68 1.2-1.01 1.94-2.47 2.22-4.41.18-1.24-.04-2.32-.65-3.16-.4-.56-.91-1-1.5-1.33-.12 1.1-.49 2.02-1.11 2.73-.84.97-2.04 1.51-3.57 1.6-1.16.07-2.28-.2-3.14-.76-.99-.65-1.55-1.62-1.58-2.73-.03-1.16.48-2.17 1.45-2.84.93-.65 2.23-.99 3.78-1.02.86-.02 1.69.01 2.47.07-.13-.86-.44-1.53-.93-1.99-.65-.62-1.62-.93-2.9-.93h-.03c-1.05.01-2.01.3-2.86.86a.75.75 0 1 1-.87-1.22c1.1-.77 2.36-1.16 3.75-1.17h.04c1.72 0 3.06.48 3.99 1.43.86.88 1.36 2.13 1.5 3.72.14.06.28.13.41.2 1.05.55 1.94 1.3 2.6 2.24.86 1.2 1.2 2.69.96 4.29-.35 2.42-1.32 4.26-2.9 5.59-1.61 1.36-3.66 2.06-6.23 2.08zm1.06-9.34c-.29.01-.58.03-.86.05-1.24.02-2.24.28-2.9.76-.5.36-.73.8-.71 1.35.03.6.33 1.07.86 1.42.5.33 1.2.49 2.03.44 1.14-.07 1.96-.44 2.5-1.11.46-.57.74-1.46.78-2.81a8 8 0 0 0-1.7-.1z"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">스레드</h3>
+            <p class="channel-handle">짧은 일상과 소식을 가볍게</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 틱톡 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-tiktok" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53 0c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">틱톡</h3>
+            <p class="channel-handle">짧고 재미있는 세 아이 영상</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+
+        <!-- 블로그 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-blog" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M7.5 8.5h9M7.5 12h9M7.5 15.5h5.5"/></svg>
+            </span>
+            <span class="tag tag-soon">준비 중</span>
+          </div>
+          <div>
+            <h3 class="channel-name">블로그</h3>
+            <p class="channel-handle">공식 블로그 · 사료·간식 이야기</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+        </article>
+      </div>
+
+      <p class="channel-more keep">채널이 열리는 대로 이곳에서 한눈에 연결할 수 있어요.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/wipung_profile.png" alt="위풍댕댕하개 로고">
+          <strong>위풍댕댕하개</strong>
+        </div>
+        <p class="footer-tagline keep">우리 아이가 매일 먹고 쓰는 것, 같이 즐겁게. 우리 집 세 아이들과 함께하는 반려견 사료·간식·용품 브랜드입니다.</p>
+      </div>
+      <div class="footer-info">
+        <strong>브랜드 정보</strong>
+        상호 위풍댕댕하개<br>
+        대표 · 사업자등록번호 · 통신판매업 신고번호 · 주소<span class="pending">추후 기입 예정</span><br>
+        대표 연락처 · 이메일<span class="pending">추후 기입 예정</span>
+        <div class="footer-contact">
+          <span class="btn footer-inquiry" aria-disabled="true">
+            <span class="store-mark mark-kakao" aria-hidden="true">T</span>
+            1:1 고객문의 / 카카오톡 문의
+            <span class="tag tag-soon">준비 중</span>
+          </span>
+          <p class="footer-contact-note">카카오톡 채널 오픈 전 · 1:1 문의 창구 준비 중입니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#" aria-disabled="true">개인정보처리방침</a>
+        <a href="#" aria-disabled="true">광고 · 애드센스 안내</a>
+        <a href="#" aria-disabled="true">이용약관</a>
+      </div>
+      <div>© 2026 위풍댕댕하개. All rights reserved.</div>
+      <div class="footer-note">개인정보처리방침·애드센스 링크는 페이지 오픈 시 연결되는 자리입니다. 이 페이지는 브랜드 홈페이지 시안(프로토타입)입니다.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
