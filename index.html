@@ -80,6 +80,19 @@
     box-shadow:0 6px 16px rgba(58,46,37,.18);
   }
   .nav a.nav-cta:hover,.nav a.nav-cta:focus-visible{background:#2b221b;color:var(--cream)}
+  .header-social{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+  .header-social a{
+    display:grid;place-items:center;width:36px;height:36px;border-radius:50%;
+    border:1px solid var(--line);background:var(--cream);
+    transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+  }
+  .header-social a:hover,.header-social a:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow-sm);outline:none}
+  .header-social a svg{width:18px;height:18px}
+  .header-social a.hs-youtube{background:#FFE9E7;color:#E5252A}
+  .header-social a.hs-instagram{background:#FBE7DC;color:#C13584}
+  .header-social a.hs-threads{background:#ECE4D6;color:var(--brown)}
+  .header-social a.hs-tiktok{background:#EFEAE0;color:#241E19}
+  .header-social a.hs-blog{background:var(--butter-soft);color:var(--caramel-deep)}
 
   /* ---------- shared ---------- */
   .section{padding:96px 0}
@@ -310,10 +323,27 @@
   .mark-naver{background:#03C75A;color:#fff}
   .mark-kakao{background:#FEE500;color:#3A1D1D}
   .mark-coupang{background:#E5252A;color:#fff}
+  .mark-toss{background:#3182F6;color:#fff}
+
+  /* ---------- stores ---------- */
+  .stores{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-2) 100%)}
+  .store-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .store-card{
+    display:flex;flex-direction:column;gap:14px;
+    background:var(--cream);border:1px solid var(--line);border-radius:24px;
+    padding:22px;box-shadow:var(--shadow-sm);
+  }
+  .store-logo{
+    width:48px;height:48px;border-radius:16px;display:grid;place-items:center;
+    font-size:16px;font-weight:900;line-height:1;flex:0 0 auto;
+  }
+  .store-name{font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+  .store-desc{font-size:13px;color:var(--brown-3);line-height:1.5;margin-top:2px}
+  .store-card .btn{width:100%;height:44px;font-size:14px;margin-top:auto}
 
   /* ---------- channels ---------- */
   .channels{background:var(--cream-2)}
-  .channel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .channel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .channel-card{
     display:flex;flex-direction:column;gap:14px;
     background:var(--cream);border:1px solid var(--line);border-radius:24px;
@@ -333,6 +363,7 @@
   .ci-threads{background:#E8E2D9;color:#3A2E25}
   .ci-tiktok{background:#E9E4DC;color:#241E19}
   .ci-blog{background:#FBF1C7;color:#C48526}
+  .ci-clip{background:#E6F3EC;color:#03A94C}
   .channel-name{font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
   .channel-handle{font-size:13px;color:var(--brown-3);line-height:1.5}
   .channel-card .btn{width:100%;height:44px;font-size:14px;margin-top:auto}
@@ -370,10 +401,42 @@
   .footer-links a{color:rgba(255,253,247,.72);border-bottom:1px dashed rgba(255,253,247,.28);padding-bottom:1px}
   .footer-links a:hover{color:var(--butter)}
   .footer-note{width:100%;font-size:12px;color:rgba(255,253,247,.4);margin-top:6px}
+  .footer-channels{display:grid;gap:20px;padding:28px 0 20px}
+  .footer-hub-group{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+  .footer-channels-copy{flex:1 1 280px}
+  .footer-channels-copy strong{display:block;font-size:14px;font-weight:800;color:var(--cream);letter-spacing:-.01em}
+  .footer-channels-copy span{display:block;font-size:12.5px;color:rgba(255,253,247,.55);margin-top:3px}
+  .footer-channel-btns{display:flex;flex-wrap:wrap;gap:8px}
+  .footer-channel-btn{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:8px 14px;border-radius:999px;
+    background:rgba(247,227,150,.12);border:1px solid rgba(247,227,150,.32);
+    color:var(--butter);font-size:13px;font-weight:700;
+    transition:background .18s ease,color .18s ease,transform .16s ease;
+  }
+  .footer-channel-btn:hover,.footer-channel-btn:focus-visible{background:var(--butter);color:var(--brown);transform:translateY(-2px);outline:none}
+  .footer-channel-btn svg{width:15px;height:15px;flex:0 0 auto}
+  .footer-store-row{display:flex;gap:8px;flex-wrap:wrap}
+  .footer-store-chip{
+    display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;
+    background:rgba(255,253,247,.06);border:1px dashed rgba(255,253,247,.18);
+    color:rgba(255,253,247,.55);font-size:12px;font-weight:600;
+  }
+  .footer-store-chip em{
+    font-style:normal;padding:1px 7px;border-radius:999px;
+    background:rgba(247,227,150,.16);color:var(--butter);font-size:11px;font-weight:700;
+  }
 
   /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .header-inner{flex-wrap:wrap;row-gap:8px}
+    .brand{order:1}
+    .header-social{order:2}
+    .nav{order:3;width:100%;flex-wrap:nowrap;justify-content:flex-start;gap:2px;margin-left:-8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+    .nav::-webkit-scrollbar{display:none}
+  }
   @media (max-width:1040px){
-    .product-grid{grid-template-columns:repeat(2,1fr)}
+    .product-grid,.store-grid{grid-template-columns:repeat(2,1fr)}
     .channel-grid{grid-template-columns:repeat(2,1fr)}
     .hero-grid{gap:36px}
   }
@@ -392,6 +455,9 @@
     .header-inner{flex-wrap:wrap;gap:8px 12px;min-height:0;padding:10px 0 8px}
     .brand-logo{width:40px;height:40px}
     .brand-name{font-size:17px}
+    .header-social{gap:4px}
+    .header-social a{width:31px;height:31px}
+    .header-social a svg{width:16px;height:16px}
     .nav{width:100%;justify-content:flex-start;flex-wrap:nowrap;gap:2px;margin-left:-8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
     .nav::-webkit-scrollbar{display:none}
     .nav a{padding:8px 8px;font-size:13px;flex:0 0 auto}
@@ -402,7 +468,7 @@
   }
   @media (max-width:560px){
     .section{padding:60px 0}
-    .product-grid,.channel-grid{grid-template-columns:1fr}
+    .product-grid,.store-grid,.channel-grid{grid-template-columns:1fr}
     .product-art{aspect-ratio:16/9}
     .product-art svg{max-width:170px}
     .store-links{padding:22px 20px}
@@ -426,9 +492,26 @@
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#story">브랜드 스토리</a>
       <a href="#products">베스트 상품</a>
-      <a href="#channels">채널 허브</a>
-      <a href="#products" class="nav-cta">스토어 바로가기</a>
+      <a href="#channels">콘텐츠 채널</a>
+      <a href="#stores" class="nav-cta">스토어 바로가기</a>
     </nav>
+    <div class="header-social" role="group" aria-label="공식 채널 바로가기">
+      <a class="hs-youtube" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener" aria-label="유튜브 @wipung_dog" title="유튜브 @wipung_dog">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+      </a>
+      <a class="hs-instagram" href="https://www.instagram.com/wipung_dog/" target="_blank" rel="noopener" aria-label="인스타그램 @wipung_dog" title="인스타그램 @wipung_dog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="hs-threads" href="https://www.threads.net/@wipung_dog" target="_blank" rel="noopener" aria-label="스레드 @wipung_dog" title="스레드 @wipung_dog">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 24h-.01c-3.58-.02-6.33-1.2-8.18-3.5C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.02.88 6.73 2.56 1.4 1.38 2.43 3.3 3.02 5.66a.75.75 0 0 1-1.45.36c-.5-2.01-1.35-3.6-2.47-4.7-1.35-1.33-3.24-2.03-5.55-2.04-3.07.02-5.42 1-6.98 2.93C3.93 6.44 3.2 8.89 3.18 12c.02 3.11.75 5.56 2.16 7.24 1.56 1.92 3.9 2.9 6.98 2.93 2.2-.02 3.79-.57 5.11-1.68 1.2-1.01 1.94-2.47 2.22-4.41.18-1.24-.04-2.32-.65-3.16-.4-.56-.91-1-1.5-1.33-.12 1.1-.49 2.02-1.11 2.73-.84.97-2.04 1.51-3.57 1.6-1.16.07-2.28-.2-3.14-.76-.99-.65-1.55-1.62-1.58-2.73-.03-1.16.48-2.17 1.45-2.84.93-.65 2.23-.99 3.78-1.02.86-.02 1.69.01 2.47.07-.13-.86-.44-1.53-.93-1.99-.65-.62-1.62-.93-2.9-.93h-.03c-1.05.01-2.01.3-2.86.86a.75.75 0 1 1-.87-1.22c1.1-.77 2.36-1.16 3.75-1.17h.04c1.72 0 3.06.48 3.99 1.43.86.88 1.36 2.13 1.5 3.72.14.06.28.13.41.2 1.05.55 1.94 1.3 2.6 2.24.86 1.2 1.2 2.69.96 4.29-.35 2.42-1.32 4.26-2.9 5.59-1.61 1.36-3.66 2.06-6.23 2.08zm1.06-9.34c-.29.01-.58.03-.86.05-1.24.02-2.24.28-2.9.76-.5.36-.73.8-.71 1.35.03.6.33 1.07.86 1.42.5.33 1.2.49 2.03.44 1.14-.07 1.96-.44 2.5-1.11.46-.57.74-1.46.78-2.81a8 8 0 0 0-1.7-.1z"/></svg>
+      </a>
+      <a class="hs-tiktok" href="https://www.tiktok.com/@wipung_dog" target="_blank" rel="noopener" aria-label="틱톡 @wipung_dog" title="틱톡 @wipung_dog">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53 0c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+      </a>
+      <a class="hs-blog" href="https://blog.naver.com/shsarang58" target="_blank" rel="noopener" aria-label="네이버 블로그 위풍댕댕하개" title="네이버 블로그 위풍댕댕하개">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M7.5 8.5h9M7.5 12h9M7.5 15.5h5.5"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -443,7 +526,7 @@
           <h1>우리 아이의 하루를,<br>더 <span class="hl">위풍댕댕하개</span>.</h1>
           <p class="hero-lead keep">세 아이들과 함께 시작한 「위풍댕댕하개」입니다. 아이가 좋아하고 보호자도 편하게 쓰는 것들을 하나씩 모았습니다.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#products">스토어 바로가기
+            <a class="btn btn-primary" href="#stores">스토어 바로가기
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="btn btn-ghost" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener">
@@ -451,7 +534,7 @@
               유튜브 @wipung_dog
             </a>
           </div>
-          <p class="hero-note">스토어 입점 준비 중 · 유튜브 채널은 지금 만나볼 수 있어요.</p>
+          <p class="hero-note">스토어는 오픈 준비 중 · 유튜브 쇼츠·인스타그램·스레드·틱톡·블로그에서 지금 만나볼 수 있어요.</p>
         </div>
 
         <div class="hero-visual">
@@ -706,38 +789,97 @@
         </article>
       </div>
 
-      <!-- 스토어 바로가기 -->
+      <!-- 스토어 바로가기 안내 -->
       <div class="store-links">
         <div class="store-links-copy">
           <strong>어디서 구매하시나요?</strong>
-          <span class="keep">스토어 입점이 완료되면 아래 버튼이 바로 연결됩니다. (현재 준비 중)</span>
+          <span class="keep">스토어 입점을 준비하고 있어요. 스토어 바로가기에서 입점 현황을 한눈에 확인하실 수 있어요.</span>
         </div>
         <div class="store-btns">
-          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
-            <span class="store-mark mark-naver" aria-hidden="true">N</span>스마트스토어 <span class="tag tag-soon">준비 중</span>
-          </span>
-          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
-            <span class="store-mark mark-kakao" aria-hidden="true">T</span>톡스토어 <span class="tag tag-soon">준비 중</span>
-          </span>
-          <span class="btn btn-yellow store-btn is-pending" aria-disabled="true">
-            <span class="store-mark mark-coupang" aria-hidden="true">C</span>쿠팡 <span class="tag tag-soon">준비 중</span>
-          </span>
+          <a class="btn btn-yellow" href="#stores">스토어 바로가기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= CHANNEL HUB ================= -->
+  <!-- ================= STORE HUB ================= -->
+  <section class="section stores" id="stores">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">STORE HUB</span>
+        <h2 class="section-title keep">위풍댕댕하개 스토어, 한눈에</h2>
+        <p class="section-lead keep">스토어 입점 절차가 끝나는 대로 버튼이 하나씩 열립니다. 지금은 모두 오픈 준비 중이에요.</p>
+      </div>
+
+      <div class="store-grid">
+        <!-- 스마트스토어 -->
+        <article class="store-card">
+          <div class="channel-top">
+            <span class="store-logo mark-naver" aria-hidden="true">N</span>
+            <span class="tag tag-soon">오픈 준비 중</span>
+          </div>
+          <div>
+            <h3 class="store-name">스마트스토어</h3>
+            <p class="store-desc keep">네이버 공식 판매처 · 입점 심사 진행 중</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">오픈 준비 중</span>
+        </article>
+
+        <!-- 카카오쇼핑(톡스토어) -->
+        <article class="store-card">
+          <div class="channel-top">
+            <span class="store-logo mark-kakao" aria-hidden="true">톡</span>
+            <span class="tag tag-soon">오픈 준비 중</span>
+          </div>
+          <div>
+            <h3 class="store-name">카카오쇼핑(톡스토어)</h3>
+            <p class="store-desc keep">카카오톡 안에서 간편하게 · 입점 준비 중</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">오픈 준비 중</span>
+        </article>
+
+        <!-- 쿠팡 -->
+        <article class="store-card">
+          <div class="channel-top">
+            <span class="store-logo mark-coupang" aria-hidden="true">C</span>
+            <span class="tag tag-soon">오픈 준비 중</span>
+          </div>
+          <div>
+            <h3 class="store-name">쿠팡</h3>
+            <p class="store-desc keep">입점 승인 완료 · 상품 준비 중</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">오픈 준비 중</span>
+        </article>
+
+        <!-- 토스쇼핑 -->
+        <article class="store-card">
+          <div class="channel-top">
+            <span class="store-logo mark-toss" aria-hidden="true">T</span>
+            <span class="tag tag-soon">오픈 준비 중</span>
+          </div>
+          <div>
+            <h3 class="store-name">토스쇼핑</h3>
+            <p class="store-desc keep">토스 앱 안에서 간편하게 · 오픈 준비 중</p>
+          </div>
+          <span class="btn is-pending" aria-disabled="true">오픈 준비 중</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTENT CHANNELS ================= -->
   <section class="section channels" id="channels">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">CHANNEL HUB</span>
-        <h2 class="section-title keep">어디서 만나도, 위풍댕댕하개</h2>
-        <p class="section-lead keep">유튜브부터 스토어·SNS까지, 채널마다 같은 마음으로 세 아이들의 이야기와 우리 아이의 하루를 전합니다.</p>
+        <span class="eyebrow">CONTENT CHANNELS</span>
+        <h2 class="section-title keep">콘텐츠 채널에서 만나요</h2>
+        <p class="section-lead keep">유튜브 쇼츠부터 인스타그램·스레드·틱톡·블로그까지, 채널마다 같은 마음으로 세 아이들의 이야기와 우리 아이의 하루를 전합니다.</p>
       </div>
 
       <div class="channel-grid">
-        <!-- YouTube -->
+        <!-- YouTube Shorts -->
         <article class="channel-card is-live">
           <div class="channel-top">
             <span class="channel-icon ci-youtube" aria-hidden="true">
@@ -746,119 +888,89 @@
             <span class="tag tag-live">연결됨</span>
           </div>
           <div>
-            <h3 class="channel-name">유튜브</h3>
+            <h3 class="channel-name">유튜브 쇼츠</h3>
             <p class="channel-handle">@wipung_dog</p>
           </div>
-          <a class="btn btn-primary" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener">채널 보기</a>
-        </article>
-
-        <!-- 스마트스토어 -->
-        <article class="channel-card">
-          <div class="channel-top">
-            <span class="channel-icon ci-naver" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h5.2l3.8 6.1V4H19v16h-5.2L10 13.9V20H5z"/></svg>
-            </span>
-            <span class="tag tag-soon">준비 중</span>
-          </div>
-          <div>
-            <h3 class="channel-name">스마트스토어</h3>
-            <p class="channel-handle">네이버 공식 판매처</p>
-          </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
-        </article>
-
-        <!-- 톡스토어 -->
-        <article class="channel-card">
-          <div class="channel-top">
-            <span class="channel-icon ci-kakao" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.8 3 2.5 6.4 2.5 10.6c0 2.6 1.7 4.9 4.3 6.3l-1 3.7c-.1.4.3.7.7.5l4.2-2.7c.4.1.9.1 1.3.1 5.2 0 9.5-3.4 9.5-7.6S17.2 3 12 3z"/></svg>
-            </span>
-            <span class="tag tag-soon">준비 중</span>
-          </div>
-          <div>
-            <h3 class="channel-name">카카오톡 쇼핑하기</h3>
-            <p class="channel-handle">톡스토어 · 카카오톡 안에서 간편하게</p>
-          </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
-        </article>
-
-        <!-- 쿠팡 -->
-        <article class="channel-card">
-          <div class="channel-top">
-            <span class="channel-icon ci-coupang" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v3.2H4zM4 10.4h16V19H4z" opacity=".18"/><path d="M8.2 8.3v7.2c0 .9.7 1.6 1.6 1.6h4.4v-2.1h-3.7c-.3 0-.5-.2-.5-.5V8.3z"/><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-            </span>
-            <span class="tag tag-soon">준비 중</span>
-          </div>
-          <div>
-            <h3 class="channel-name">쿠팡</h3>
-            <p class="channel-handle">쿠팡 공식 판매처</p>
-          </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+          <a class="btn btn-primary" href="https://www.youtube.com/@wipung_dog/shorts" target="_blank" rel="noopener">쇼츠 보기</a>
         </article>
 
         <!-- 인스타그램 -->
-        <article class="channel-card">
+        <article class="channel-card is-live">
           <div class="channel-top">
             <span class="channel-icon ci-instagram" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
             </span>
-            <span class="tag tag-soon">준비 중</span>
+            <span class="tag tag-live">연결됨</span>
           </div>
           <div>
             <h3 class="channel-name">인스타그램</h3>
-            <p class="channel-handle">세 아이들의 일상을 사진으로</p>
+            <p class="channel-handle">@wipung_dog</p>
           </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+          <a class="btn btn-primary" href="https://www.instagram.com/wipung_dog/" target="_blank" rel="noopener">채널 보기</a>
         </article>
 
         <!-- 스레드 -->
-        <article class="channel-card">
+        <article class="channel-card is-live">
           <div class="channel-top">
             <span class="channel-icon ci-threads" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 24h-.01c-3.58-.02-6.33-1.2-8.18-3.5C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.02.88 6.73 2.56 1.4 1.38 2.43 3.3 3.02 5.66a.75.75 0 0 1-1.45.36c-.5-2.01-1.35-3.6-2.47-4.7-1.35-1.33-3.24-2.03-5.55-2.04-3.07.02-5.42 1-6.98 2.93C3.93 6.44 3.2 8.89 3.18 12c.02 3.11.75 5.56 2.16 7.24 1.56 1.92 3.9 2.9 6.98 2.93 2.2-.02 3.79-.57 5.11-1.68 1.2-1.01 1.94-2.47 2.22-4.41.18-1.24-.04-2.32-.65-3.16-.4-.56-.91-1-1.5-1.33-.12 1.1-.49 2.02-1.11 2.73-.84.97-2.04 1.51-3.57 1.6-1.16.07-2.28-.2-3.14-.76-.99-.65-1.55-1.62-1.58-2.73-.03-1.16.48-2.17 1.45-2.84.93-.65 2.23-.99 3.78-1.02.86-.02 1.69.01 2.47.07-.13-.86-.44-1.53-.93-1.99-.65-.62-1.62-.93-2.9-.93h-.03c-1.05.01-2.01.3-2.86.86a.75.75 0 1 1-.87-1.22c1.1-.77 2.36-1.16 3.75-1.17h.04c1.72 0 3.06.48 3.99 1.43.86.88 1.36 2.13 1.5 3.72.14.06.28.13.41.2 1.05.55 1.94 1.3 2.6 2.24.86 1.2 1.2 2.69.96 4.29-.35 2.42-1.32 4.26-2.9 5.59-1.61 1.36-3.66 2.06-6.23 2.08zm1.06-9.34c-.29.01-.58.03-.86.05-1.24.02-2.24.28-2.9.76-.5.36-.73.8-.71 1.35.03.6.33 1.07.86 1.42.5.33 1.2.49 2.03.44 1.14-.07 1.96-.44 2.5-1.11.46-.57.74-1.46.78-2.81a8 8 0 0 0-1.7-.1z"/></svg>
             </span>
-            <span class="tag tag-soon">준비 중</span>
+            <span class="tag tag-live">연결됨</span>
           </div>
           <div>
             <h3 class="channel-name">스레드</h3>
-            <p class="channel-handle">짧은 일상과 소식을 가볍게</p>
+            <p class="channel-handle">@wipung_dog</p>
           </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+          <a class="btn btn-primary" href="https://www.threads.net/@wipung_dog" target="_blank" rel="noopener">채널 보기</a>
         </article>
 
         <!-- 틱톡 -->
-        <article class="channel-card">
+        <article class="channel-card is-live">
           <div class="channel-top">
             <span class="channel-icon ci-tiktok" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53 0c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
             </span>
-            <span class="tag tag-soon">준비 중</span>
+            <span class="tag tag-live">연결됨</span>
           </div>
           <div>
             <h3 class="channel-name">틱톡</h3>
-            <p class="channel-handle">짧고 재미있는 세 아이 영상</p>
+            <p class="channel-handle">@wipung_dog</p>
           </div>
-          <span class="btn is-pending" aria-disabled="true">준비 중</span>
+          <a class="btn btn-primary" href="https://www.tiktok.com/@wipung_dog" target="_blank" rel="noopener">채널 보기</a>
         </article>
 
-        <!-- 블로그 -->
-        <article class="channel-card">
+        <!-- 네이버 블로그 -->
+        <article class="channel-card is-live">
           <div class="channel-top">
             <span class="channel-icon ci-blog" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M7.5 8.5h9M7.5 12h9M7.5 15.5h5.5"/></svg>
             </span>
+            <span class="tag tag-live">연결됨</span>
+          </div>
+          <div>
+            <h3 class="channel-name">네이버 블로그</h3>
+            <p class="channel-handle">위풍댕댕하개 · @shsarang58</p>
+          </div>
+          <a class="btn btn-primary" href="https://blog.naver.com/shsarang58" target="_blank" rel="noopener">블로그 보기</a>
+        </article>
+
+        <!-- 네이버 클립 -->
+        <article class="channel-card">
+          <div class="channel-top">
+            <span class="channel-icon ci-clip" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.2l5 2.8-5 2.8V9.2z" fill="currentColor" stroke="none"/></svg>
+            </span>
             <span class="tag tag-soon">준비 중</span>
           </div>
           <div>
-            <h3 class="channel-name">블로그</h3>
-            <p class="channel-handle">공식 블로그 · 사료·간식 이야기</p>
+            <h3 class="channel-name">네이버 클립</h3>
+            <p class="channel-handle">짧은 영상으로 만나는 세 아이 일상</p>
           </div>
           <span class="btn is-pending" aria-disabled="true">준비 중</span>
         </article>
       </div>
 
-      <p class="channel-more keep">채널이 열리는 대로 이곳에서 한눈에 연결할 수 있어요.</p>
+      <p class="channel-more keep">지금 열린 채널은 모두 연결되어 있어요. 스토어와 네이버 클립은 오픈 준비가 끝나는 대로 이곳에서 연결됩니다.</p>
     </div>
   </section>
 
@@ -891,6 +1003,50 @@
       </div>
     </div>
 
+    <div class="footer-channels" aria-label="스토어와 콘텐츠 채널 바로가기">
+      <div class="footer-hub-group">
+        <div class="footer-channels-copy">
+          <strong>스토어 바로가기</strong>
+          <span>오픈 준비 중인 스토어는 심사·상품 준비가 끝나는 대로 연결됩니다.</span>
+        </div>
+        <div class="footer-store-row" aria-label="오픈 준비 중인 스토어">
+          <span class="footer-store-chip">스마트스토어 <em>오픈 준비 중</em></span>
+          <span class="footer-store-chip">카카오쇼핑(톡스토어) <em>오픈 준비 중</em></span>
+          <span class="footer-store-chip">쿠팡 <em>오픈 준비 중</em></span>
+          <span class="footer-store-chip">토스쇼핑 <em>오픈 준비 중</em></span>
+        </div>
+      </div>
+      <div class="footer-hub-group">
+        <div class="footer-channels-copy">
+          <strong>콘텐츠 채널</strong>
+          <span>위풍댕댕하개는 아래 채널에서 지금 만나볼 수 있어요.</span>
+        </div>
+        <div class="footer-channel-btns">
+          <a class="footer-channel-btn" href="https://www.youtube.com/@wipung_dog/shorts" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            유튜브 쇼츠
+          </a>
+          <a class="footer-channel-btn" href="https://www.instagram.com/wipung_dog/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            인스타그램
+          </a>
+          <a class="footer-channel-btn" href="https://www.threads.net/@wipung_dog" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.2 24h-.01c-3.58-.02-6.33-1.2-8.18-3.5C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.02.88 6.73 2.56 1.4 1.38 2.43 3.3 3.02 5.66a.75.75 0 0 1-1.45.36c-.5-2.01-1.35-3.6-2.47-4.7-1.35-1.33-3.24-2.03-5.55-2.04-3.07.02-5.42 1-6.98 2.93C3.93 6.44 3.2 8.89 3.18 12c.02 3.11.75 5.56 2.16 7.24 1.56 1.92 3.9 2.9 6.98 2.93 2.2-.02 3.79-.57 5.11-1.68 1.2-1.01 1.94-2.47 2.22-4.41.18-1.24-.04-2.32-.65-3.16-.4-.56-.91-1-1.5-1.33-.12 1.1-.49 2.02-1.11 2.73-.84.97-2.04 1.51-3.57 1.6-1.16.07-2.28-.2-3.14-.76-.99-.65-1.55-1.62-1.58-2.73-.03-1.16.48-2.17 1.45-2.84.93-.65 2.23-.99 3.78-1.02.86-.02 1.69.01 2.47.07-.13-.86-.44-1.53-.93-1.99-.65-.62-1.62-.93-2.9-.93h-.03c-1.05.01-2.01.3-2.86.86a.75.75 0 1 1-.87-1.22c1.1-.77 2.36-1.16 3.75-1.17h.04c1.72 0 3.06.48 3.99 1.43.86.88 1.36 2.13 1.5 3.72.14.06.28.13.41.2 1.05.55 1.94 1.3 2.6 2.24.86 1.2 1.2 2.69.96 4.29-.35 2.42-1.32 4.26-2.9 5.59-1.61 1.36-3.66 2.06-6.23 2.08zm1.06-9.34c-.29.01-.58.03-.86.05-1.24.02-2.24.28-2.9.76-.5.36-.73.8-.71 1.35.03.6.33 1.07.86 1.42.5.33 1.2.49 2.03.44 1.14-.07 1.96-.44 2.5-1.11.46-.57.74-1.46.78-2.81a8 8 0 0 0-1.7-.1z"/></svg>
+            스레드
+          </a>
+          <a class="footer-channel-btn" href="https://www.tiktok.com/@wipung_dog" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53 0c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            틱톡
+          </a>
+          <a class="footer-channel-btn" href="https://blog.naver.com/shsarang58" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M7.5 8.5h9M7.5 12h9M7.5 15.5h5.5"/></svg>
+            네이버 블로그
+          </a>
+          <span class="footer-store-chip">네이버 클립 <em>준비 중</em></span>
+        </div>
+      </div>
+    </div>
+
     <div class="footer-bottom">
       <div class="footer-links">
         <a href="#" aria-disabled="true">개인정보처리방침</a>
@@ -898,7 +1054,7 @@
         <a href="#" aria-disabled="true">이용약관</a>
       </div>
       <div>© 2026 위풍댕댕하개. All rights reserved.</div>
-      <div class="footer-note">개인정보처리방침·애드센스 링크는 페이지 오픈 시 연결되는 자리입니다. 이 페이지는 브랜드 홈페이지 시안(프로토타입)입니다.</div>
+      <div class="footer-note">개인정보처리방침·광고 안내 페이지는 준비되는 대로 연결됩니다.</div>
     </div>
   </div>
 </footer>
