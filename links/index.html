@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>위풍댕댕하개 · 링크 모음</title>
+<meta name="description" content="매일 쓰기 좋은 데일리 간식과 반려견 용품, 위풍댕댕하개 채널을 한곳에서 만나보세요.">
+<meta name="theme-color" content="#FFFDF7">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wipungdog.github.io/links/">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/wipung_favicon_64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/wipung_touch_icon_180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="위풍댕댕하개">
+<meta property="og:title" content="위풍댕댕하개 · 링크 모음">
+<meta property="og:description" content="매일 쓰기 좋은 데일리 간식과 반려견 용품, 위풍댕댕하개 채널을 한곳에서 만나보세요.">
+<meta property="og:url" content="https://wipungdog.github.io/links/">
+<meta property="og:image" content="https://wipungdog.github.io/assets/wipung_profile.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="위풍댕댕하개 · 링크 모음">
+<meta name="twitter:description" content="매일 쓰기 좋은 데일리 간식과 반려견 용품, 위풍댕댕하개 채널을 한곳에서 만나보세요.">
+<meta name="twitter:image" content="https://wipungdog.github.io/assets/wipung_profile.png">
+<style>
+  /* 홈페이지(index.html)와 같은 브랜드 팔레트를 그대로 사용 */
+  :root{
+    --butter:#F7E396;
+    --butter-soft:#FBF1C7;
+    --butter-deep:#EFD063;
+    --cream:#FFFDF7;
+    --cream-2:#FFF9E8;
+    --brown:#3A2E25;
+    --brown-2:#5E4F42;
+    --brown-3:#8A7767;
+    --caramel:#E0A23C;
+    --caramel-deep:#C48526;
+    --peach:#F9DDBF;
+    --line:rgba(58,46,37,.10);
+    --line-strong:rgba(58,46,37,.16);
+    --shadow-sm:0 6px 18px rgba(58,46,37,.06);
+    --shadow-md:0 18px 40px rgba(58,46,37,.10);
+    --shadow-lift:0 12px 28px rgba(224,162,60,.22);
+    --col:460px;
+  }
+
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    min-height:100dvh;
+    background:var(--cream);
+    color:var(--brown);
+    font-family:"Noto Sans CJK KR","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Pretendard",sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,p{margin:0}
+  .keep{word-break:keep-all}
+
+  /* ---------- page & background glow ---------- */
+  .page{
+    position:relative;
+    overflow:hidden;
+    min-height:100vh;
+    min-height:100dvh;
+    padding:calc(44px + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom));
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  .page::before,.page::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    filter:blur(64px);
+    pointer-events:none;
+    z-index:0;
+  }
+  .page::before{width:340px;height:340px;background:rgba(247,227,150,.62);top:-190px;right:-130px}
+  .page::after{width:280px;height:280px;background:rgba(249,221,191,.55);bottom:-170px;left:-130px}
+  /* 은은한 도트 패턴 */
+  .page .dots{
+    position:absolute;inset:0;z-index:0;pointer-events:none;
+    background-image:radial-gradient(rgba(224,162,60,.16) 1.1px, transparent 1.2px);
+    background-size:22px 22px;
+    -webkit-mask-image:linear-gradient(180deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,0) 46%);
+            mask-image:linear-gradient(180deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,0) 46%);
+  }
+  .shell{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:var(--col);
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  /* ---------- profile ---------- */
+  .profile{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    padding:6px 0 26px;
+  }
+  .avatar{
+    position:relative;
+    width:124px;height:124px;
+    border-radius:50%;
+    padding:5px;
+    background:linear-gradient(140deg,#FFFDF7 0%,var(--butter) 52%,var(--butter-deep) 100%);
+    box-shadow:0 16px 36px rgba(224,162,60,.26), 0 2px 0 rgba(255,255,255,.8) inset;
+  }
+  .avatar img{
+    width:100%;height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    background:var(--butter-soft);
+    border:3px solid #fff;
+  }
+  .avatar .paw{
+    position:absolute;right:-4px;bottom:-2px;
+    width:34px;height:34px;border-radius:50%;
+    display:grid;place-items:center;
+    background:var(--brown);color:var(--butter);
+    font-size:16px;line-height:1;
+    border:2.5px solid var(--cream);
+    box-shadow:0 6px 14px rgba(58,46,37,.22);
+  }
+  .brand-name{
+    margin-top:18px;
+    font-size:27px;
+    font-weight:900;
+    letter-spacing:-.045em;
+    line-height:1.25;
+    color:var(--brown);
+  }
+  .brand-name .hl{
+    position:relative;display:inline-block;z-index:0;
+  }
+  .brand-name .hl::after{
+    content:"";position:absolute;left:-.08em;right:-.08em;bottom:.04em;height:.34em;
+    background:var(--butter);border-radius:5px;z-index:-1;
+  }
+  .tagline{
+    margin-top:12px;
+    max-width:300px;
+    color:var(--brown-2);
+    font-size:14.5px;
+    line-height:1.65;
+    letter-spacing:-.005em;
+  }
+  .badges{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+    margin-top:14px;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:5px;
+    padding:5px 11px;border-radius:999px;
+    background:rgba(255,253,247,.78);
+    border:1px solid rgba(224,162,60,.3);
+    color:var(--brown-2);
+    font-size:11.5px;font-weight:700;line-height:1.4;
+    backdrop-filter:blur(4px);
+  }
+
+  /* ---------- link cards ---------- */
+  .links{
+    display:flex;
+    flex-direction:column;
+    gap:11px;
+  }
+  .link-card{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:13px;
+    width:100%;
+    min-height:68px;
+    padding:12px 14px 12px 13px;
+    border-radius:22px;
+    background:rgba(255,253,247,.92);
+    border:1.5px solid var(--line);
+    box-shadow:var(--shadow-sm);
+    transition:transform .16s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+    overflow:hidden;
+  }
+  .link-card:hover,.link-card:focus-visible{
+    transform:translateY(-2px);
+    border-color:rgba(224,162,60,.55);
+    box-shadow:var(--shadow-md);
+    outline:none;
+  }
+  .link-card:focus-visible{
+    outline:3px solid rgba(224,162,60,.6);
+    outline-offset:2px;
+  }
+  .link-card:active{transform:scale(.985)}
+
+  .link-emoji{
+    flex:0 0 auto;
+    width:44px;height:44px;
+    border-radius:14px;
+    display:grid;place-items:center;
+    background:var(--butter-soft);
+    font-size:21px;line-height:1;
+  }
+  .link-text{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+  .link-text strong{
+    display:block;
+    font-size:16px;
+    font-weight:800;
+    letter-spacing:-.025em;
+    line-height:1.4;
+    color:var(--brown);
+    word-break:keep-all;
+  }
+  .link-text span{
+    display:block;
+    font-size:12px;
+    font-weight:500;
+    color:var(--brown-3);
+    line-height:1.45;
+    letter-spacing:-.005em;
+  }
+  .link-arrow{
+    flex:0 0 auto;
+    width:28px;height:28px;
+    border-radius:50%;
+    display:grid;place-items:center;
+    color:var(--brown-3);
+    background:rgba(58,46,37,.045);
+    transition:transform .16s ease, background .18s ease, color .18s ease;
+  }
+  .link-arrow svg{width:15px;height:15px}
+  .link-card:hover .link-arrow,.link-card:focus-visible .link-arrow{
+    transform:translateX(2px);
+    background:var(--butter);
+    color:var(--brown);
+  }
+
+  /* 홈페이지 버튼 = 버터 옐로우 포인트 */
+  .link-card.is-primary{
+    background:linear-gradient(135deg,#F9E8A8 0%,var(--butter) 55%,#F1D270 100%);
+    border-color:rgba(224,162,60,.42);
+    box-shadow:0 10px 24px rgba(224,162,60,.26);
+  }
+  .link-card.is-primary .link-emoji{
+    background:rgba(255,253,247,.72);
+    box-shadow:0 3px 8px rgba(58,46,37,.08) inset;
+  }
+  .link-card.is-primary .link-text span{color:rgba(58,46,37,.62)}
+  .link-card.is-primary .link-arrow{background:rgba(255,253,247,.6);color:var(--brown)}
+  .link-card.is-primary:hover,.link-card.is-primary:focus-visible{
+    border-color:rgba(196,133,38,.55);
+    box-shadow:var(--shadow-lift);
+  }
+  .link-card.is-primary:hover .link-arrow,.link-card.is-primary:focus-visible .link-arrow{
+    background:var(--brown);color:var(--butter);
+  }
+
+  /* 채널별 아이콘 타일 색 — 홈페이지 헤더 소셜 색과 동일 */
+  .tint-naver{background:var(--butter-soft)}
+  .tint-instagram{background:#FBE7DC}
+  .tint-threads{background:#ECE4D6}
+  .tint-youtube{background:#FFE9E7}
+
+  /* ---------- partner (쿠팡 파트너스 추천템) ---------- */
+  .partner{
+    margin-top:22px;
+    border-radius:18px;
+    border:1.5px dashed rgba(58,46,37,.18);
+    background:rgba(255,249,232,.72);
+    padding:12px 16px;
+    text-align:center;
+  }
+  .partner-note{
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--brown-3);
+    line-height:1.55;
+    letter-spacing:-.005em;
+  }
+  .partner-disclosure{
+    margin-top:6px;
+    font-size:11px;
+    color:var(--brown-3);
+    line-height:1.55;
+  }
+
+  /* ---------- footer ---------- */
+  .footer{
+    margin-top:30px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    text-align:center;
+  }
+  .footer-brand{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:13px;font-weight:800;letter-spacing:-.03em;color:var(--brown-2);
+  }
+  .footer-brand img{width:20px;height:20px;border-radius:50%}
+  .footer-copy{font-size:11px;color:var(--brown-3);letter-spacing:.01em}
+  .footer-top-link{
+    margin-top:4px;
+    display:inline-flex;align-items:center;gap:4px;
+    font-size:12px;font-weight:700;color:var(--caramel-deep);
+  }
+  .footer-top-link:hover,.footer-top-link:focus-visible{text-decoration:underline;text-underline-offset:3px;outline:none}
+
+  @media (min-width:560px){
+    .page{padding-top:56px}
+    .avatar{width:136px;height:136px}
+    .brand-name{font-size:30px}
+    .link-card{min-height:72px;padding:14px 16px 14px 14px}
+    .link-emoji{width:46px;height:46px;font-size:22px}
+    .link-text strong{font-size:16.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="dots" aria-hidden="true"></div>
+
+  <div class="shell">
+
+    <!-- ================= 프로필 ================= -->
+    <header class="profile">
+      <div class="avatar">
+        <img src="assets/wipung_profile_480.webp" width="480" height="480" alt="위풍댕댕하개 프로필 로고">
+        <span class="paw" aria-hidden="true">🐾</span>
+      </div>
+      <h1 class="brand-name"><span class="hl">위풍댕댕하개</span></h1>
+      <p class="tagline keep">매일 쓰기 좋은 데일리 간식과 반려견 용품</p>
+      <div class="badges" aria-label="브랜드 키워드">
+        <span class="badge">🐶 같이 즐기는</span>
+        <span class="badge">🦴 데일리 · 실속</span>
+      </div>
+    </header>
+
+    <!-- ================= 링크 버튼 ================= -->
+    <!--
+      [링크 수정 안내]
+      - 아래 버튼들은 모두 실제로 확인된 공개 주소만 연결했습니다.
+      - 쿠팡 상품 버튼(배변봉투 20롤 더블팩 / 노즈워크 북 2종 세트)은
+        공개 상품 URL을 외부에서 확인할 수 없어(쿠팡 비로그인 접속 차단) 이번 버전에서 제외했습니다.
+        공개 URL이 확인되면 아래 <nav class="links"> 안에 같은 형식의 <a class="link-card">를 추가하세요.
+      - 모든 외부 링크는 target="_blank" rel="noopener"로 새 창에서 엽니다.
+    -->
+    <nav class="links" aria-label="위풍댕댕하개 링크">
+
+      <!-- 1. 홈페이지 -->
+      <a class="link-card is-primary" href="https://wipungdog.github.io/" target="_blank" rel="noopener">
+        <span class="link-emoji" aria-hidden="true">🏠</span>
+        <span class="link-text">
+          <strong>위풍댕댕하개 홈페이지</strong>
+          <span>브랜드 소개와 스토어 안내</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <!-- 2. 네이버 블로그 -->
+      <a class="link-card" href="https://blog.naver.com/shsarang58" target="_blank" rel="noopener">
+        <span class="link-emoji tint-naver" aria-hidden="true">📝</span>
+        <span class="link-text">
+          <strong>네이버 블로그</strong>
+          <span>일상과 정보를 기록해요</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <!-- 3. 인스타그램 -->
+      <a class="link-card" href="https://www.instagram.com/wipung_dog/" target="_blank" rel="noopener">
+        <span class="link-emoji tint-instagram" aria-hidden="true">📸</span>
+        <span class="link-text">
+          <strong>인스타그램 (@wipung_dog)</strong>
+          <span>데일리 소식</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <!-- 4. 스레드 -->
+      <a class="link-card" href="https://www.threads.net/@wipung_dog" target="_blank" rel="noopener">
+        <span class="link-emoji tint-threads" aria-hidden="true">🧵</span>
+        <span class="link-text">
+          <strong>스레드 (@wipung_dog)</strong>
+          <span>짧은 이야기</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <!-- 5. 유튜브 -->
+      <a class="link-card" href="https://www.youtube.com/@wipung_dog" target="_blank" rel="noopener">
+        <span class="link-emoji tint-youtube" aria-hidden="true">▶️</span>
+        <span class="link-text">
+          <strong>유튜브 (@wipung_dog)</strong>
+          <span>영상으로 만나요</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+    </nav>
+
+    <!-- ================= 쿠팡 파트너스 추천템 (준비 중) =================
+      지금은 실제 link.coupang.com 링크가 없어 화면에 "준비 중" 한 줄만 표시합니다.
+      실제 파트너스 링크가 생기면 아래 주석을 해제하고 href에 링크를 넣으세요.
+      (가짜 링크·빈 버튼은 넣지 않습니다. 링크를 넣는 순간부터 공정위 대가성 문구를 함께 노출하세요.)
+
+      <a class="link-card" href="실제_링크.coupang.com_주소" target="_blank" rel="noopener sponsored">
+        <span class="link-emoji tint-instagram" aria-hidden="true">🛒</span>
+        <span class="link-text">
+          <strong>상품 이름</strong>
+          <span>짧은 설명 · 가격</span>
+        </span>
+        <span class="link-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+
+      <p class="partner-disclosure">이 게시물/페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    -->
+    <section class="partner" aria-label="추천템">
+      <p class="partner-note">🚧 추천템 링크 준비 중</p>
+      <!--
+        실제 쿠팡 파트너스 링크 추가 시 함께 노출할 공정위 대가성 문구:
+        "이 게시물/페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      -->
+    </section>
+
+    <!-- ================= 푸터 ================= -->
+    <footer class="footer">
+      <span class="footer-brand">
+        <img src="assets/wipung_profile_480.webp" width="20" height="20" alt="">
+        위풍댕댕하개
+      </span>
+      <span class="footer-copy">© 위풍댕댕하개</span>
+      <a class="footer-top-link" href="https://wipungdog.github.io/" target="_blank" rel="noopener">홈페이지에서 더 보기 →</a>
+    </footer>
+
+  </div>
+</main>
+</body>
+</html>
