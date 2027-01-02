@@ -288,11 +288,27 @@
     line-height:1.55;
     letter-spacing:-.005em;
   }
+  .partner-title{
+    font-size:13px;
+    font-weight:800;
+    color:var(--brown-2);
+    letter-spacing:-.02em;
+    line-height:1.5;
+  }
   .partner-disclosure{
-    margin-top:6px;
-    font-size:11px;
-    color:var(--brown-3);
+    margin:6px 0 2px;
+    font-size:11.5px;
+    color:var(--brown-2);
     line-height:1.55;
+    font-weight:600;
+  }
+  .partner .link-card{
+    margin-top:10px;
+    text-align:left;
+  }
+  .partner .link-card + .partner-disclosure{
+    margin-top:10px;
+    margin-bottom:2px;
   }
 
   /* ---------- footer ---------- */
@@ -437,30 +453,25 @@
 
     </nav>
 
-    <!-- ================= 쿠팡 파트너스 추천템 (준비 중) =================
-      지금은 실제 link.coupang.com 링크가 없어 화면에 "준비 중" 한 줄만 표시합니다.
-      실제 파트너스 링크가 생기면 아래 주석을 해제하고 href에 링크를 넣으세요.
-      (가짜 링크·빈 버튼은 넣지 않습니다. 링크를 넣는 순간부터 공정위 대가성 문구를 함께 노출하세요.)
-
-      <a class="link-card" href="실제_링크.coupang.com_주소" target="_blank" rel="noopener sponsored">
-        <span class="link-emoji tint-instagram" aria-hidden="true">🛒</span>
+    <!-- ================= 쿠팡 파트너스 추천템 =================
+      실제 발급된 단축링크(link.coupang.com)만 연결합니다.
+      링크가 노출되는 동안 공정위 대가성 문구를 섹션 위·아래에 함께 표시합니다.
+      - 가격은 변동될 수 있어 "~원대 (가격 변동 가능)"로 적습니다.
+      - 반려견 실명·견종은 적지 않습니다. -->
+    <section class="partner" aria-label="쿠팡 파트너스 추천템">
+      <p class="partner-title">🛒 위풍댕댕하개 추천템</p>
+      <p class="partner-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <a class="link-card" href="https://link.coupang.com/a/jYvew1xYyq" target="_blank" rel="noopener sponsored">
+        <span class="link-emoji" aria-hidden="true">🐾</span>
         <span class="link-text">
-          <strong>상품 이름</strong>
-          <span>짧은 설명 · 가격</span>
+          <strong>강아지 겨울 방수신발 (레드)</strong>
+          <span>털 안감 · 방수·미끄럼방지 바닥 · 17,280원대 (가격 변동 가능)</span>
         </span>
         <span class="link-arrow" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
         </span>
       </a>
-
-      <p class="partner-disclosure">이 게시물/페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-    -->
-    <section class="partner" aria-label="추천템">
-      <p class="partner-note">🚧 추천템 링크 준비 중</p>
-      <!--
-        실제 쿠팡 파트너스 링크 추가 시 함께 노출할 공정위 대가성 문구:
-        "이 게시물/페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
-      -->
+      <p class="partner-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </section>
 
     <!-- ================= 푸터 ================= -->
